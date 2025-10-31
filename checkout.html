@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Evans Beauty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.jpg" alt="Evans Beauty Logo" class="logo">
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="checkout">
+    <h2>Checkout</h2>
+    <form>
+      <label for="payment-method">Select Payment Method:</label>
+      <select id="payment-method">
+        <option value="mpesa">M-Pesa</option>
+        <option value="paypal">PayPal</option>
+        <option value="credit-card">Credit Card</option>
+      </select>
+
+      <button type="button" class="btn" onclick="alert('Payment simulated. Thank you for shopping!')">Complete Payment</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Evans Beauty | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

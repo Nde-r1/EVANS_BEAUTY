@@ -1,0 +1,219 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffe6f2;
+  padding: 15px 50px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ff4fa0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links .active {
+  color: #ff4fa0;
+}
+
+/* Hero section with background image */
+.hero {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ff4fa0;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #e03389;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  color: #ff4fa0;
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  font-size: 0.9em;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.product-card span {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.about-us, .testimonials, .security-info {
+  padding: 50px 20px;
+  text-align: center;
+  background: #fff;
+  margin: 30px auto;
+  border-radius: 10px;
+  width: 90%;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.testimonial {
+  background: #ffe6f2;
+  padding: 20px;
+  border-radius: 10px;
+  width: 280px;
+}
+/* Footer layout */
+footer {
+  background-color: #ffe6f2;
+  text-align: center;
+  padding: 30px 15px;
+  color: #333;
+  margin-top: 50px;
+}
+
+.footer-lists {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.footer-section h4 {
+  color: #ff4fa0;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  font-size: 0.95em;
+  margin: 4px 0;
+  color: #555;
+}
+
+/* Button styles with hover glow */
+button, .btn {
+  background-color: #ff4fa0;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  background-color: #e03389;
+  box-shadow: 0 0 12px #ff4fa0;
+  transform: translateY(-2px);
+}
+
+/* Checkout page button tweak */
+.checkout-btn {
+  display: inline-block;
+  background-color: #ff4fa0;
+  color: white;
+  border-radius: 25px;
+  padding: 12px 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #e03389;
+  box-shadow: 0 0 12px #ff4fa0;
+  transform: translateY(-2px);
+}
